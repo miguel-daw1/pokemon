@@ -1,0 +1,25 @@
+.card{
+    margin: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 7%;
+}
+.card-evo{
+    border: 2px solid orangered;
+    box-shadow: 11px 13px 22px 0px rgba(149,161,11,0.75);
+-webkit-box-shadow: 11px 13px 22px 0px rgba(149,161,11,0.75);
+-moz-box-shadow: 11px 13px 22px 0px rgba(149,161,11,0.75);
+}
+.card-normal{
+    border: 2px solid blue;
+}
+div img{
+    height: 100px;
+    width: 100px;
+    border-radius: 7px;
+}
+div span{
+    background-color: yellowgreen;
+    border-radius: 1.5rem;
+    padding: 1rem;
+}
